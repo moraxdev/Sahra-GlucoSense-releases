@@ -1,13 +1,23 @@
 {
   "windows": {
-    "build": 4,
-    "version": "0.1.3",
-    "notes": "New app icon; Save as PDF now opens the print dialog; Show-in-folder fixed after export",
+    "build": 5,
+    "version": "0.1.4",
+    "notes": "Android app (Bluetooth sync, same features as PC); phone-friendly layout",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.3.exe",
-    "signature": "7deb4fb296caadd265e3c109a054998653fb20b88c67d6f1ae14bf0650c4f3228406d3ca74fef6c38f0aec6be107854dec1609e0f5272a5cc278bca3aef3090d",
-    "size": 3720743,
-    "sha256": "80a073d4a3e97214339a8516fa2b125b29f00d4dc5d781f8762c9db8a7a2d94d"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.4.exe",
+    "signature": "b96bffa4f3cdf07296ae28a3bdab7eb47904de62d4b50c9d2885c9a7b050542241de41c38f0355bcac2a6605b2cecabb8c3cfa049553c978a2074b3b22dd0f0e",
+    "size": 3721299,
+    "sha256": "d6adbf11c6ef18ccac50c382368c0f0f71bc3657411878a3c90c53c23c138303"
+  },
+  "android": {
+    "code": 5,
+    "version": "0.1.4",
+    "notes": "Android app (Bluetooth sync, same features as PC); phone-friendly layout",
+    "force": false,
+    "minCode": 0,
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.1.4.apk",
+    "size": 2396805,
+    "sha256": "f78e682a758696478ef02e53dd1496880916764c8f5a9a83471d26d27c2ab080"
   }
 }
