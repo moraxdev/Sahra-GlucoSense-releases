@@ -1,0 +1,8 @@
+{
+  "name": "Sahra GlucoSense",
+  "displayName": "Sahra GlucoSense",
+  "description": "Reads your Accu-Chek meter and turns readings into trends, insights and a doctor report.",
+  "exe": "sahra-glucosense.exe",
+  "color": "cyan",
+  "publicKey": "cdc189be791c5a13c79e61d00ff963a75d4774dad4e7f03b7834b217a5acf0e3"
+}

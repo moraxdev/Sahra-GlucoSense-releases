@@ -6,6 +6,8 @@
     "force": false,
     "minBuild": 0,
     "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.1.exe",
-    "signature": "f27d0af7740a3a5b2fe82e2bbf07f329dc9c191c95f0b62d92b483de2e351a372622631669dd41c04baa88a510f3127cef2d89f041d1b2a9395fb6ecfe3aea08"
+    "signature": "f27d0af7740a3a5b2fe82e2bbf07f329dc9c191c95f0b62d92b483de2e351a372622631669dd41c04baa88a510f3127cef2d89f041d1b2a9395fb6ecfe3aea08",
+    "size": 3658964,
+    "sha256": "b073ff86fc16eb1ede3c5a6144e0e31bee685b20445856e98d712d893dc04e68"
   }
 }
