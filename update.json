@@ -5,7 +5,7 @@
     "notes": "First version: Bluetooth + USB sync, trends, patterns, smart insights, doctor report",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/sahra-glucosense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.0.exe",
-    "signature": "b4a659768721275c5d76511be82642a804c222dcfe0bfed1b1ab4e623ed1cc8f1ef692d284c84c9bbd8c759a8033096ce0b964ed071b84b468903fc2230ba505"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.0.exe",
+    "signature": "018014b7ff6f0415fbb22485841cd2c6b58506672b8e002fce31ffdab39150733459b60de785d20c26b6a3b2b3c4d9f489eb66f03903cdd29d337c9769c6800b"
   }
 }
