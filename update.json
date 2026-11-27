@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 8,
-    "version": "0.3.0",
-    "notes": "Share the doctor report as PDF, copy a text summary, and share the logbook",
+    "build": 9,
+    "version": "0.4.0",
+    "notes": "Big-change detection with your notes, A1c-over-time with projection, meter health checks",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.3.0.exe",
-    "signature": "17ca8b9b8b42ac19bb210db3045b954e9ae56183b411c1f49927843c61bae09f3c29f0166bf222128cb098a78cfaaa662b3102973dc33d4607bda42c14710a0a",
-    "size": 3725965,
-    "sha256": "6302f4a82898bf831835bc49e20e007b578f340ebcd26e7a4011c7be416e4c24"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.4.0.exe",
+    "signature": "5e637bbe71916416e8abe6177dbc0dd508096418b2d94af0c206cbe79cf40403c9a03107a4b27791cbc638a02b241b41d300ed13a155c9d18d19f21dea016e0b",
+    "size": 3728319,
+    "sha256": "84c06394331a4e61b2e10b60233a00e581400094030957447bcfefea76b7851a"
   },
   "android": {
-    "code": 9,
-    "version": "0.3.0",
-    "notes": "Share the doctor report as PDF, copy a text summary, and share the logbook",
+    "code": 10,
+    "version": "0.4.0",
+    "notes": "Big-change detection with your notes, A1c-over-time with projection, meter health checks",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.3.0.apk",
-    "size": 2399609,
-    "sha256": "ef2715f43bc5913e60f7330220bd937fe6cc15c893f4970b07da3f7087c49fdc"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.4.0.apk",
+    "size": 2402645,
+    "sha256": "878ab7c8ab130e7ac1d603143152e7f0930f1e7c8b478efb9c664c1a394806d1"
   }
 }
