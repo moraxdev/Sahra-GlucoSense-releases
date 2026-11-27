@@ -1,13 +1,13 @@
 {
   "windows": {
-    "build": 3,
-    "version": "0.1.2",
-    "notes": "Pages scroll again; charts fit the screen size",
+    "build": 4,
+    "version": "0.1.3",
+    "notes": "New app icon; Save as PDF now opens the print dialog; Show-in-folder fixed after export",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.2.exe",
-    "signature": "65aa950426a2cc31c62e80af2d58ce939972ee66f1e2f8a556ec1ba69d1f8810697c6e6ebbf8a3a049b0cf29510c14e4690f5a5bf66606e5cab55650b6708206",
-    "size": 3659057,
-    "sha256": "4ae733d18e9f0fe0b6b062abc06a9cf149386f7e5b10db3cc253d6893f2ae719"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.3.exe",
+    "signature": "7deb4fb296caadd265e3c109a054998653fb20b88c67d6f1ae14bf0650c4f3228406d3ca74fef6c38f0aec6be107854dec1609e0f5272a5cc278bca3aef3090d",
+    "size": 3720743,
+    "sha256": "80a073d4a3e97214339a8516fa2b125b29f00d4dc5d781f8762c9db8a7a2d94d"
   }
 }
