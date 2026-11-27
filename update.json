@@ -11,13 +11,13 @@
     "sha256": "84c06394331a4e61b2e10b60233a00e581400094030957447bcfefea76b7851a"
   },
   "android": {
-    "code": 11,
-    "version": "0.4.1",
-    "notes": "Top of the screen no longer hidden under the status bar",
+    "code": 12,
+    "version": "0.4.2",
+    "notes": "Fix: screen top no longer under the status bar (Android 15)",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.4.1.apk",
-    "size": 2402957,
-    "sha256": "5660b087c0bd2c00670037497dc7249b7589206006ee13662c4cbef5c76db8b6"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.4.2.apk",
+    "size": 2403073,
+    "sha256": "887b3a025989b97f0fa51a0b5dfb60d6bc6843c411e334f8f8ba7714acee1b3c"
   }
 }
