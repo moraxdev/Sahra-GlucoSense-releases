@@ -11,13 +11,13 @@
     "sha256": "d6adbf11c6ef18ccac50c382368c0f0f71bc3657411878a3c90c53c23c138303"
   },
   "android": {
-    "code": 5,
-    "version": "0.1.4",
-    "notes": "Android app (Bluetooth sync, same features as PC); phone-friendly layout",
+    "code": 6,
+    "version": "0.1.5",
+    "notes": "Bluetooth pairing fixed: pairs over Bluetooth Low Energy",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.1.4.apk",
-    "size": 2396805,
-    "sha256": "f78e682a758696478ef02e53dd1496880916764c8f5a9a83471d26d27c2ab080"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.1.5.apk",
+    "size": 2397405,
+    "sha256": "d598a2969979b3a1c06ce12be7655106008d2abdac77ec397bd830ac785e9609"
   }
 }
