@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 9,
-    "version": "0.4.0",
-    "notes": "Big-change detection with your notes, A1c-over-time with projection, meter health checks",
+    "build": 10,
+    "version": "0.5.0",
+    "notes": "GitHub history: readings, notes and labs saved to your private repo and shared by every PC and phone",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.4.0.exe",
-    "signature": "5e637bbe71916416e8abe6177dbc0dd508096418b2d94af0c206cbe79cf40403c9a03107a4b27791cbc638a02b241b41d300ed13a155c9d18d19f21dea016e0b",
-    "size": 3728319,
-    "sha256": "84c06394331a4e61b2e10b60233a00e581400094030957447bcfefea76b7851a"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.5.0.exe",
+    "signature": "179cde2cc7d335d2a5285c6ab485469b675099455e04b282636888f4e40661959e93c89d1c258cf8074a58a7061ebe036d7ad4b9cd26efc273ef6c77579c370d",
+    "size": 3730055,
+    "sha256": "dfe5d6c746d2626040ab9d22c527d1fc1fc51f5614325b5a1ecb7053835ed5ed"
   },
   "android": {
-    "code": 12,
-    "version": "0.4.2",
-    "notes": "Fix: screen top no longer under the status bar (Android 15)",
+    "code": 13,
+    "version": "0.5.0",
+    "notes": "GitHub history: readings, notes and labs saved to your private repo and shared by every PC and phone",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.4.2.apk",
-    "size": 2403073,
-    "sha256": "887b3a025989b97f0fa51a0b5dfb60d6bc6843c411e334f8f8ba7714acee1b3c"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.5.0.apk",
+    "size": 2404713,
+    "sha256": "975bcb72b043eba8b029b6fc5d0b2e969228039d10580edffb4c5c927038ef74"
   }
 }
