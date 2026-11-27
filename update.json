@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 5,
-    "version": "0.1.4",
-    "notes": "Android app (Bluetooth sync, same features as PC); phone-friendly layout",
+    "build": 6,
+    "version": "0.1.6",
+    "notes": "Pairing: lower button for pairing mode, Android's own PIN box, and a Bluetooth-settings fallback",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.4.exe",
-    "signature": "b96bffa4f3cdf07296ae28a3bdab7eb47904de62d4b50c9d2885c9a7b050542241de41c38f0355bcac2a6605b2cecabb8c3cfa049553c978a2074b3b22dd0f0e",
-    "size": 3721299,
-    "sha256": "d6adbf11c6ef18ccac50c382368c0f0f71bc3657411878a3c90c53c23c138303"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.6.exe",
+    "signature": "487556f3e32285e962b8d22afae3a8d44fc3ba53a0c9eec12203136679d669d66cb26eb049bb08e8cbbbd180bffffa85b28d9669e8669d0671df03c0998ef80a",
+    "size": 3721232,
+    "sha256": "a475efa003804bf846681123fa54a978da3f6752ddbf8cb30cd058d63ad7e6d6"
   },
   "android": {
-    "code": 6,
-    "version": "0.1.5",
-    "notes": "Bluetooth pairing fixed: pairs over Bluetooth Low Energy",
+    "code": 7,
+    "version": "0.1.6",
+    "notes": "Pairing: lower button for pairing mode, Android's own PIN box, and a Bluetooth-settings fallback",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.1.5.apk",
-    "size": 2397405,
-    "sha256": "d598a2969979b3a1c06ce12be7655106008d2abdac77ec397bd830ac785e9609"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.1.6.apk",
+    "size": 2397461,
+    "sha256": "d8ba1cd890f6fdbd702d13ac47988d2d4dfaf8a84b60a5a4d0452b0e39669d60"
   }
 }
