@@ -11,13 +11,13 @@
     "sha256": "84c06394331a4e61b2e10b60233a00e581400094030957447bcfefea76b7851a"
   },
   "android": {
-    "code": 10,
-    "version": "0.4.0",
-    "notes": "Big-change detection with your notes, A1c-over-time with projection, meter health checks",
+    "code": 11,
+    "version": "0.4.1",
+    "notes": "Top of the screen no longer hidden under the status bar",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.4.0.apk",
-    "size": 2402645,
-    "sha256": "878ab7c8ab130e7ac1d603143152e7f0930f1e7c8b478efb9c664c1a394806d1"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.4.1.apk",
+    "size": 2402957,
+    "sha256": "5660b087c0bd2c00670037497dc7249b7589206006ee13662c4cbef5c76db8b6"
   }
 }
