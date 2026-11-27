@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 6,
-    "version": "0.1.6",
-    "notes": "Pairing: lower button for pairing mode, Android's own PIN box, and a Bluetooth-settings fallback",
+    "build": 7,
+    "version": "0.2.0",
+    "notes": "Syncs the meter automatically every time the app opens; new 'Today' range",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.6.exe",
-    "signature": "487556f3e32285e962b8d22afae3a8d44fc3ba53a0c9eec12203136679d669d66cb26eb049bb08e8cbbbd180bffffa85b28d9669e8669d0671df03c0998ef80a",
-    "size": 3721232,
-    "sha256": "a475efa003804bf846681123fa54a978da3f6752ddbf8cb30cd058d63ad7e6d6"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.2.0.exe",
+    "signature": "8011369a6b76b71cf8f4624ceee51ec1d61c15e76c2da38c116938783c0bc33ca35e97978f4fcdcb2251029ccdf1e5a17160ad214ca700f88de1621b0172030d",
+    "size": 3721307,
+    "sha256": "8a2c1eb0e44eee5be8f018c16f5036c03c8179aca46ea2f7f48ab21399689541"
   },
   "android": {
-    "code": 7,
-    "version": "0.1.6",
-    "notes": "Pairing: lower button for pairing mode, Android's own PIN box, and a Bluetooth-settings fallback",
+    "code": 8,
+    "version": "0.2.0",
+    "notes": "Syncs the meter automatically every time the app opens; new 'Today' range",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.1.6.apk",
-    "size": 2397461,
-    "sha256": "d8ba1cd890f6fdbd702d13ac47988d2d4dfaf8a84b60a5a4d0452b0e39669d60"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.2.0.apk",
+    "size": 2397625,
+    "sha256": "0376ecd9a6df13d7e8c675efef89a089cfa95c7885f8d44eb1f8b04e52782a30"
   }
 }
