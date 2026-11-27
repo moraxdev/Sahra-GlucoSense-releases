@@ -1,11 +1,11 @@
 {
   "windows": {
-    "build": 1,
-    "version": "0.1.0",
-    "notes": "First version: Bluetooth + USB sync, trends, patterns, smart insights, doctor report",
+    "build": 2,
+    "version": "0.1.1",
+    "notes": "Opens full screen; chart labels no longer cut off",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.0.exe",
-    "signature": "018014b7ff6f0415fbb22485841cd2c6b58506672b8e002fce31ffdab39150733459b60de785d20c26b6a3b2b3c4d9f489eb66f03903cdd29d337c9769c6800b"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.1.1.exe",
+    "signature": "f27d0af7740a3a5b2fe82e2bbf07f329dc9c191c95f0b62d92b483de2e351a372622631669dd41c04baa88a510f3127cef2d89f041d1b2a9395fb6ecfe3aea08"
   }
 }
