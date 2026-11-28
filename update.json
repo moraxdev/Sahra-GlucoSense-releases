@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 10,
-    "version": "0.5.0",
-    "notes": "GitHub history: readings, notes and labs saved to your private repo and shared by every PC and phone",
+    "build": 11,
+    "version": "0.5.1",
+    "notes": "GitHub sync: clear status, step-by-step connection test, sync log with what to do on errors",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.5.0.exe",
-    "signature": "179cde2cc7d335d2a5285c6ab485469b675099455e04b282636888f4e40661959e93c89d1c258cf8074a58a7061ebe036d7ad4b9cd26efc273ef6c77579c370d",
-    "size": 3730055,
-    "sha256": "dfe5d6c746d2626040ab9d22c527d1fc1fc51f5614325b5a1ecb7053835ed5ed"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.5.1.exe",
+    "signature": "44306ff727e32977a6f7d714350b935867a5f96fae2a6e23aa4b204204463a42fc104298961b9afc4c86f7c0f312f05968d0da8fabc290e2564ad2c84afa3603",
+    "size": 3731400,
+    "sha256": "1a811e30cdc96341d8a63d9b879cb0e006089dbe3667ce972f4bc004d87fd2cc"
   },
   "android": {
-    "code": 13,
-    "version": "0.5.0",
-    "notes": "GitHub history: readings, notes and labs saved to your private repo and shared by every PC and phone",
+    "code": 14,
+    "version": "0.5.1",
+    "notes": "GitHub sync: clear status, step-by-step connection test, sync log with what to do on errors",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.5.0.apk",
-    "size": 2404713,
-    "sha256": "975bcb72b043eba8b029b6fc5d0b2e969228039d10580edffb4c5c927038ef74"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.5.1.apk",
+    "size": 2406429,
+    "sha256": "8370b352682766b42d9bf86d46b889c72f2d13f60ed052b9861cac81d3cf080d"
   }
 }
