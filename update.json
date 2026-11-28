@@ -1,14 +1,14 @@
 {
   "windows": {
-    "build": 11,
-    "version": "0.5.1",
-    "notes": "GitHub sync: clear status, step-by-step connection test, sync log with what to do on errors",
+    "build": 12,
+    "version": "0.5.2",
+    "notes": "Fix: PC could not reach GitHub for history sync",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.5.1.exe",
-    "signature": "44306ff727e32977a6f7d714350b935867a5f96fae2a6e23aa4b204204463a42fc104298961b9afc4c86f7c0f312f05968d0da8fabc290e2564ad2c84afa3603",
-    "size": 3731400,
-    "sha256": "1a811e30cdc96341d8a63d9b879cb0e006089dbe3667ce972f4bc004d87fd2cc"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.5.2.exe",
+    "signature": "7dbf171cfa3c48867a58df8134a5c65c74a62658033d6606b29cbda6529e435ba90648c21d95d17ea2511552dc7e3ce2e9383b76abdef5422ae3239ced247b0e",
+    "size": 3731690,
+    "sha256": "b974198ebe93d5517fa43affe2659662ebe57317f69c40b0c66626e6735312bd"
   },
   "android": {
     "code": 14,
