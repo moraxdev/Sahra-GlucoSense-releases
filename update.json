@@ -1,14 +1,14 @@
 {
   "windows": {
-    "build": 13,
-    "version": "0.6.0",
-    "notes": "Meter status button (green/yellow/red, tap to retry), meter first on start, auto-retry; fixed time-of-day tags Morning 4-12, Afternoon 12-5, Evening 5-4 on all readings",
+    "build": 14,
+    "version": "0.7.0",
+    "notes": "Runs in the tray and starts with Windows; syncs by itself when you switch the meter on (Bluetooth) or plug it in (USB)",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.6.0.exe",
-    "signature": "5a415b8bfd601b1200db1727bdc45c0ac2d88d772faacf99f5c69581908113e18f4349af3fda959d31b935694746e4eda1d7a8b3d7e175d9704069a728025001",
-    "size": 3732551,
-    "sha256": "2a1e3272e568d4584f6c2a1dafc958ca9d18a11c92e37647128da3615d0600f3"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.7.0.exe",
+    "signature": "0df18f7cd38e733a8659cfc25f69ce65c74e0bf6e3c049061bcf4e848aac291636135e2ca41f27472dde98b9141c49960604665a7a3eecb476bf94cadfb00400",
+    "size": 3784924,
+    "sha256": "bcb16c7c3f59b34aa93bd4f2ba3b3ed7602bc1fe4e067d8d79d48486ac658bf6"
   },
   "android": {
     "code": 15,
