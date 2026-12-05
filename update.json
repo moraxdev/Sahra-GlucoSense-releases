@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 14,
-    "version": "0.7.0",
-    "notes": "Runs in the tray and starts with Windows; syncs by itself when you switch the meter on (Bluetooth) or plug it in (USB)",
+    "build": 15,
+    "version": "0.8.0",
+    "notes": "Remove a reading from statistics with a reason (wrong reading, unwashed hands\u2026); it stays greyed in the Logbook, can be restored, never comes back from the meter, and syncs to all devices",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.7.0.exe",
-    "signature": "0df18f7cd38e733a8659cfc25f69ce65c74e0bf6e3c049061bcf4e848aac291636135e2ca41f27472dde98b9141c49960604665a7a3eecb476bf94cadfb00400",
-    "size": 3784924,
-    "sha256": "bcb16c7c3f59b34aa93bd4f2ba3b3ed7602bc1fe4e067d8d79d48486ac658bf6"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.8.0.exe",
+    "signature": "61272ba4ff0ae7afdd837fcd354421dd71bd365afb15bc845105da249f11fbec55d72292b99603586e09d623f16781efce754a299a35ce3ba116ce445ba89109",
+    "size": 3784885,
+    "sha256": "584cea0aaae7712b44b54fdac95adbac9b3c77ec43e685930a596d83c27e08bc"
   },
   "android": {
-    "code": 15,
-    "version": "0.6.0",
-    "notes": "Meter status button (green/yellow/red, tap to retry), meter first on start, auto-retry; fixed time-of-day tags Morning 4-12, Afternoon 12-5, Evening 5-4 on all readings",
+    "code": 16,
+    "version": "0.8.0",
+    "notes": "Remove a reading from statistics with a reason (wrong reading, unwashed hands\u2026); it stays greyed in the Logbook, can be restored, never comes back from the meter, and syncs to all devices",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.6.0.apk",
-    "size": 2407421,
-    "sha256": "367580f8ea76d8e4154d08753908c385939894729d07e483608d02b6b28f3ef0"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.8.0.apk",
+    "size": 2408809,
+    "sha256": "be3eb1ba295302ad9c8f3b8bbd114d797b30009df6252560336a93c7cb660193"
   }
 }
