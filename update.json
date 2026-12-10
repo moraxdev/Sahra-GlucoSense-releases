@@ -1,22 +1,22 @@
 {
   "windows": {
-    "build": 17,
-    "version": "0.9.0",
-    "notes": "Gemini AI connection: paste your key in Settings and test it (key stays on the device)",
+    "build": 16,
+    "version": "0.8.1",
+    "notes": "New date ranges: 1, 2, 3, 4 and 6 months",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.9.0.exe",
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.8.1.exe",
     "signature": "1b23e907ce60a76f5e03bdcd2525d35d5b49bcb3cdba2ef7817875567188209c40ddd23e4f82c4b88e820870ba77ba456e5fbf134e585570a15352e1b8548c00",
     "size": 3785225,
     "sha256": "06e92c1dbf4f757b00a670840215701ce8a1d4c1cc990e7a2416018cd920b3f7"
   },
   "android": {
-    "code": 18,
-    "version": "0.9.0",
-    "notes": "Gemini AI connection: paste your key in Settings and test it (key stays on the device)",
+    "code": 17,
+    "version": "0.8.1",
+    "notes": "New date ranges: 1, 2, 3, 4 and 6 months",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.9.0.apk",
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.8.1.apk",
     "size": 2408829,
     "sha256": "ea6c3913fb7a2017370d3de9a5e4b8c4ebbac0f07ee2b4387f9af6189001c76f"
   }
