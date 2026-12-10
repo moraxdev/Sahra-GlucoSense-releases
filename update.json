@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 17,
-    "version": "0.9.0",
-    "notes": "Gemini AI: key in Settings, choose the model (cheapest by default), today's usage and daily-limit alerts",
+    "build": 18,
+    "version": "0.10.0",
+    "notes": "AI: analysis with number check, weekly summary, what the app learned (with your feedback), Ask AI, pre-visit doctor summary, read lab results from a photo; forecasts: fasting range, overnight low risk, early warning",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.9.0.exe",
-    "signature": "f6107cea94914b21789465a4dd8c3acdf4e2baa5f357334a34f3c39e5f9b8b181d43819ece7e3e584a4e82c7c3d71c62f5734f4e5bd41373ec412ef34779080c",
-    "size": 3787523,
-    "sha256": "a90d73a2fe71ef0a46534946177d0219952bcfd2902b707a3b49d04032f8c8d5"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.10.0.exe",
+    "signature": "75b15f85d8daa714a4e664d44c780a986ab824c2cd745c37507539389ee1db7da08a327b7b574d82d1853f46a74306b88c7701831813393b4b0d1a75364bea0d",
+    "size": 3793930,
+    "sha256": "3549f40dcb75899a66041801267ab00997260309d54d66bb08f1469a3773d190"
   },
   "android": {
-    "code": 18,
-    "version": "0.9.0",
-    "notes": "Gemini AI: key in Settings, choose the model (cheapest by default), today's usage and daily-limit alerts",
+    "code": 19,
+    "version": "0.10.0",
+    "notes": "AI: analysis with number check, weekly summary, what the app learned (with your feedback), Ask AI, pre-visit doctor summary, read lab results from a photo; forecasts: fasting range, overnight low risk, early warning",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.9.0.apk",
-    "size": 2411037,
-    "sha256": "bb37f674dc52d2d11ba82a887d0d0cc944b26c2ab8026e45a4a2cae8fd84b653"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.10.0.apk",
+    "size": 2418493,
+    "sha256": "fc6ccd501c58a301f9919f80923ed0c51f73881276536a7cfee2c823d9cf9e17"
   }
 }
