@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 15,
-    "version": "0.8.0",
-    "notes": "Remove a reading from statistics with a reason (wrong reading, unwashed hands\u2026); it stays greyed in the Logbook, can be restored, never comes back from the meter, and syncs to all devices",
+    "build": 16,
+    "version": "0.8.1",
+    "notes": "New date ranges: 1, 2, 3, 4 and 6 months",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.8.0.exe",
-    "signature": "61272ba4ff0ae7afdd837fcd354421dd71bd365afb15bc845105da249f11fbec55d72292b99603586e09d623f16781efce754a299a35ce3ba116ce445ba89109",
-    "size": 3784885,
-    "sha256": "584cea0aaae7712b44b54fdac95adbac9b3c77ec43e685930a596d83c27e08bc"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.8.1.exe",
+    "signature": "1b23e907ce60a76f5e03bdcd2525d35d5b49bcb3cdba2ef7817875567188209c40ddd23e4f82c4b88e820870ba77ba456e5fbf134e585570a15352e1b8548c00",
+    "size": 3785225,
+    "sha256": "06e92c1dbf4f757b00a670840215701ce8a1d4c1cc990e7a2416018cd920b3f7"
   },
   "android": {
-    "code": 16,
-    "version": "0.8.0",
-    "notes": "Remove a reading from statistics with a reason (wrong reading, unwashed hands\u2026); it stays greyed in the Logbook, can be restored, never comes back from the meter, and syncs to all devices",
+    "code": 17,
+    "version": "0.8.1",
+    "notes": "New date ranges: 1, 2, 3, 4 and 6 months",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.8.0.apk",
-    "size": 2408809,
-    "sha256": "be3eb1ba295302ad9c8f3b8bbd114d797b30009df6252560336a93c7cb660193"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.8.1.apk",
+    "size": 2408829,
+    "sha256": "ea6c3913fb7a2017370d3de9a5e4b8c4ebbac0f07ee2b4387f9af6189001c76f"
   }
 }
