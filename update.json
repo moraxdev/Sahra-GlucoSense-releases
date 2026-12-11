@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 19,
-    "version": "0.11.0",
-    "notes": "Simpler app: 4 pages (Today, History, Report, Settings); Today shows your latest reading and the one thing worth knowing; AI kept only for the weekly summary",
+    "build": 20,
+    "version": "0.11.1",
+    "notes": "Phone layout fixes: History tabs visible, Logbook as compact rows, range buttons wrap",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.11.0.exe",
-    "signature": "4642b970044d8726384e7efe4f80521832b0b4ab23f1ffaaaebc2e30b31ee93084eeb13feecf7ce28fe8e9070331157da1096af485d0a735fbff1545354bcb01",
-    "size": 3789951,
-    "sha256": "0d452208a00005046724275232590053f736dd91123e04e6547ad4c985b83ff2"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.11.1.exe",
+    "signature": "a14140b64a65cf78530fd1971ba000afa0e7d05676fc0d15704dc63574cc9a40c4fd3e109ee86df19b6c998b20388bdd5a07197e6a4ed9b4daa2144718b4990a",
+    "size": 3790366,
+    "sha256": "c66a43714c9a3907decceb169826930cedd8fb3e93d71b257ae43231eec32c7e"
   },
   "android": {
-    "code": 20,
-    "version": "0.11.0",
-    "notes": "Simpler app: 4 pages (Today, History, Report, Settings); Today shows your latest reading and the one thing worth knowing; AI kept only for the weekly summary",
+    "code": 21,
+    "version": "0.11.1",
+    "notes": "Phone layout fixes: History tabs visible, Logbook as compact rows, range buttons wrap",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.11.0.apk",
-    "size": 2414065,
-    "sha256": "dad23d9853e3dc89bcccf03ff00ae5fdf90f22601cdeda8248f7922c7268fcd9"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.11.1.apk",
+    "size": 2414393,
+    "sha256": "f397d8b48ce468fdcf9ce4d1c3ec0246a143a528090e039f66e58e000a8f57a6"
   }
 }
