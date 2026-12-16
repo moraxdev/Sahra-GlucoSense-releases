@@ -1,23 +1,23 @@
 {
   "windows": {
-    "build": 20,
-    "version": "0.11.1",
-    "notes": "Phone layout fixes: History tabs visible, Logbook as compact rows, range buttons wrap",
+    "build": 21,
+    "version": "0.11.2",
+    "notes": "Phone: connects to the meter by itself as soon as you switch it on, while the app is open (stops in the background)",
     "force": false,
     "minBuild": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.11.1.exe",
-    "signature": "a14140b64a65cf78530fd1971ba000afa0e7d05676fc0d15704dc63574cc9a40c4fd3e109ee86df19b6c998b20388bdd5a07197e6a4ed9b4daa2144718b4990a",
-    "size": 3790366,
-    "sha256": "c66a43714c9a3907decceb169826930cedd8fb3e93d71b257ae43231eec32c7e"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/windows/Sahra-GlucoSense-Setup-0.11.2.exe",
+    "signature": "6c6b56380d4329f7703327d95d099e5c785150ee14b6fd0f042557220ddf6037e25a548e1dbf3d7e4d8e6bccc99eadb5ff2ca3ea1dcba8077c2dbbfcdcb80d02",
+    "size": 3790761,
+    "sha256": "9e8329df92b7464f671ff54648f489f62a25e5247c216729798a73ab94431b61"
   },
   "android": {
-    "code": 21,
-    "version": "0.11.1",
-    "notes": "Phone layout fixes: History tabs visible, Logbook as compact rows, range buttons wrap",
+    "code": 22,
+    "version": "0.11.2",
+    "notes": "Phone: connects to the meter by itself as soon as you switch it on, while the app is open (stops in the background)",
     "force": false,
     "minCode": 0,
-    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.11.1.apk",
-    "size": 2414393,
-    "sha256": "f397d8b48ce468fdcf9ce4d1c3ec0246a143a528090e039f66e58e000a8f57a6"
+    "url": "https://raw.githubusercontent.com/moraxdev/Sahra-GlucoSense-releases/main/android/Sahra-GlucoSense-0.11.2.apk",
+    "size": 2416329,
+    "sha256": "12d905acc9da57f67f3d97fdf3c298d0906901ba0e553a55c80abbb3179f71a2"
   }
 }
